@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ho Jiu Therapy - Keajaiban Terapi Api Tradisional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --maroon: #800000;
+            --gold-accent: #D4AF37;
+            --cream: #F5F5DC;
+            --dark-maroon: #4A0000;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cream);
+            /* Mengubah teks utama menjadi hitam pekat agar lebih jelas */
+            color: #000000;
+        }
+        .bg-maroon { background-color: var(--maroon); }
+        .text-gold { color: var(--gold-accent); }
+        .border-gold { border-color: var(--gold-accent); }
+        .bg-gold { background-color: var(--gold-accent); }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(128, 0, 0, 0.85), rgba(74, 0, 0, 0.95)), url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Menyesuaikan warna teks abu-abu menjadi hitam transparan agar tetap kontras */
+        .text-gray-600 { color: #1a1a1a; }
+        .text-gray-700 { color: #000000; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="bg-maroon text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold flex items-center">
+                <i class="fa-solid fa-fire-flame-curved text-gold mr-2"></i>
+                <span>HO JIU <span class="text-gold">CENTRE</span></span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-gold transition">Beranda</a>
+                <a href="#about" class="hover:text-gold transition">Tentang</a>
+                <a href="#benefits" class="hover:text-gold transition">Manfaat</a>
+                <a href="#procedure" class="hover:text-gold transition">Prosedur</a>
+                <a href="#pricing" class="hover:text-gold transition">Layanan</a>
+                <a href="#contact" class="bg-gold px-4 py-2 rounded-full text-maroon font-bold hover:bg-white transition">Reservasi</a>
+            </div>
+            <div class="md:hidden">
+                <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-gradient text-white h-[80vh] flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-4">Pulihkan Keseimbangan Tubuh dengan Kehangatan Api Tradisional</h1>
+            <p class="text-lg md:text-xl mb-8 opacity-100">Terapi Ho Jiu: Metode kuno untuk membuang rasa dingin, meredakan nyeri kronis, dan mendetoksifikasi tubuh Anda secara alami.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-gold text-maroon px-8 py-3 rounded-md font-bold text-lg hover:scale-105 transition shadow-xl">Mulai Terapi Sekarang</a>
+                <a href="#about" class="border-2 border-white px-8 py-3 rounded-md font-bold text-lg hover:bg-white hover:text-maroon transition">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tentang Ho Jiu -->
+    <section id="about" class="py-20 container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <div class="bg-gray-200 w-full h-80 rounded-lg shadow-inner flex items-center justify-center text-gray-500 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Terapi Relaksasi" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-2 text-sm italic text-center text-black">[Gambar: Suasana Klinik Ho Jiu]</p>
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-serif font-bold text-maroon mb-6">Apa itu Terapi Ho Jiu?</h2>
+                <p class="leading-relaxed mb-4">
+                    <strong>Ho Jiu</strong> (Api-Alkohol) adalah salah satu teknik pengobatan tertua dari Tiongkok yang menggunakan media handuk basah dan api terkontrol di atas area tubuh tertentu. 
+                </p>
+                <p class="leading-relaxed mb-4">
+                    Sejarah mencatat teknik ini telah digunakan selama ribuan tahun untuk mengusir "Elemen Dingin" dan "Lembap" yang terperangkap dalam otot dan sendi. Sensasi panas yang menembus ke dalam memberikan rasa relaksasi yang luar biasa, jauh melampaui pijat biasa.
+                </p>
+                <div class="bg-maroon/5 border-l-4 border-gold p-4">
+                    <p class="italic font-medium">"Rasakan kehangatan yang meresap hingga ke tulang, memulihkan energi vital (Qi) Anda dalam hitungan menit."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manfaat Utama -->
+    <section id="benefits" class="bg-maroon text-white py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif font-bold text-center mb-16 text-white">Manfaat Utama Terapi Ho Jiu</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-dark-maroon p-8 rounded-lg text-center hover:transform hover:-translate-y-2 transition shadow-2xl border border-gold/30">
+                    <i class="fa-solid fa-droplet text-gold text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Detoksifikasi Alami</h3>
+                    <p class="opacity-100">Memicu keringat dalam untuk mengeluarkan racun dan limbah metabolisme dari dalam sel tubuh.</p>
+                </div>
+                <div class="bg-dark-maroon p-8 rounded-lg text-center hover:transform hover:-translate-y-2 transition shadow-2xl border border-gold/30">
+                    <i class="fa-solid fa-wind text-gold text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Usir Masuk Angin</h3>
+                    <p class="opacity-100">Sangat efektif untuk meredakan masuk angin kronis, perut kembung, dan rasa berat di kepala.</p>
+                </div>
+                <div class="bg-dark-maroon p-8 rounded-lg text-center hover:transform hover:-translate-y-2 transition shadow-2xl border border-gold/30">
+                    <i class="fa-solid fa-bone text-gold text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-3 text-gold">Pereda Nyeri Sendi</h3>
+                    <p class="opacity-100">Melancarkan aliran darah di area sendi dan punggung yang kaku akibat nyeri kronis atau saraf terjepit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prosedur & Keamanan -->
+    <section id="procedure" class="py-20 container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-serif font-bold text-maroon">Keamanan Adalah Prioritas Kami</h2>
+            <p class="mt-2 font-medium">Setiap prosedur dilakukan oleh praktisi bersertifikat dengan protokol keselamatan ketat.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <ol class="space-y-6">
+                    <li class="flex gap-4">
+                        <span class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 font-bold">1</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-maroon">Persiapan Handuk Pelindung</h4>
+                            <p>Beberapa lapis handuk basah diletakkan di atas tubuh sebagai isolator panas yang aman.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 font-bold">2</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-maroon">Aplikasi Alkohol Medis</h4>
+                            <p>Cairan khusus diaplikasikan di atas handuk untuk menciptakan api yang terkontrol.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 font-bold">3</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-maroon">Pemantauan Suhu</h4>
+                            <p>Api hanya dinyalakan selama 5-10 detik setiap siklus, disesuaikan dengan toleransi pasien.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="bg-gold text-white w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 font-bold">4</span>
+                        <div>
+                            <h4 class="font-bold text-lg text-maroon">Relaksasi Penutup</h4>
+                            <p>Setelah terapi api, dilakukan pemijatan ringan untuk mengunci energi hangat dalam tubuh.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+            <div class="order-1 md:order-2 bg-gray-200 h-96 rounded-lg flex items-center justify-center overflow-hidden relative shadow-lg">
+                <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Terapi Api" class="w-full h-full object-cover opacity-90">
+                <div class="absolute bottom-4 left-4 right-4 text-center p-3 bg-maroon/90 text-white rounded text-sm font-bold">
+                    [Gambar: Ilustrasi Terapi Api Profesional]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Layanan -->
+    <section id="pricing" class="bg-gray-200 py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-serif font-bold text-center text-maroon mb-16">Pilihan Paket Terapi</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Paket 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-maroon">
+                    <h3 class="text-xl font-bold mb-2 text-maroon">Terapi Punggung Fokus</h3>
+                    <p class="mb-6 text-sm font-medium">Target: Pegal pundak & pinggang</p>
+                    <div class="text-3xl font-bold text-black mb-6">Rp 150.000 <span class="text-sm font-normal text-gray-500">/ 45 Menit</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Konsultasi Singkat</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Terapi Api 10 Siklus</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Pijat Relaksasi Punggung</li>
+                    </ul>
+                    <a href="#contact" class="block text-center border-2 border-maroon text-maroon py-2 rounded-md font-bold hover:bg-maroon hover:text-white transition">Pilih Paket</a>
+                </div>
+                <!-- Paket 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-2xl border-t-4 border-gold scale-105 relative">
+                    <div class="absolute top-0 right-0 bg-gold text-white px-4 py-1 text-xs font-bold rounded-bl-lg">TERPOPULER</div>
+                    <h3 class="text-xl font-bold mb-2 text-maroon">Ho Jiu Signature Full Body</h3>
+                    <p class="mb-6 text-sm font-medium">Target: Detoksifikasi Menyeluruh</p>
+                    <div class="text-3xl font-bold text-black mb-6">Rp 350.000 <span class="text-sm font-normal text-gray-500">/ 90 Menit</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Diagnosa Qi & Darah</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Terapi Api Seluruh Tubuh</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Bekam (Opsional)</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Teh Herbal Spesial</li>
+                    </ul>
+                    <a href="#contact" class="block text-center bg-maroon text-white py-2 rounded-md font-bold hover:bg-dark-maroon transition shadow-lg">Pilih Paket</a>
+                </div>
+                <!-- Paket 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-maroon">
+                    <h3 class="text-xl font-bold mb-2 text-maroon">Paket Sendi & Sendawa</h3>
+                    <p class="mb-6 text-sm font-medium">Target: Nyeri lutut & masuk angin</p>
+                    <div class="text-3xl font-bold text-black mb-6">Rp 200.000 <span class="text-sm font-normal text-gray-500">/ 60 Menit</span></div>
+                    <ul class="space-y-3 mb-8">
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Kompres Herbal Hangat</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Terapi Api Area Sendi</li>
+                        <li><i class="fa-solid fa-check text-green-700 mr-2"></i> Baluran Minyak Jahe</li>
+                    </ul>
+                    <a href="#contact" class="block text-center border-2 border-maroon text-maroon py-2 rounded-md font-bold hover:bg-maroon hover:text-white transition">Pilih Paket</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 container mx-auto px-4 max-w-4xl">
+        <h2 class="text-3xl font-serif font-bold text-center text-maroon mb-12">Tanya Jawab (FAQ)</h2>
+        <div class="space-y-4">
+            <details class="group bg-white p-6 rounded-lg shadow-md border-l-4 border-gold cursor-pointer">
+                <summary class="font-bold text-maroon flex justify-between items-center list-none">
+                    Apakah terapinya sakit atau panas menyengat?
+                    <span class="group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <p class="mt-4 leading-relaxed">Sama sekali tidak. Anda hanya akan merasakan kehangatan yang nyaman dan dalam. Handuk basah bertindak sebagai pelindung sehingga kulit Anda tidak tersentuh api secara langsung. Sebagian besar pasien bahkan tertidur saat terapi.</p>
+            </details>
+            <details class="group bg-white p-6 rounded-lg shadow-md border-l-4 border-gold cursor-pointer">
+                <summary class="font-bold text-maroon flex justify-between items-center list-none">
+                    Siapa yang tidak diperbolehkan melakukan terapi ini?
+                    <span class="group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <p class="mt-4 leading-relaxed">Kami tidak menyarankan terapi ini untuk wanita hamil, penderita hipertensi berat, orang dengan luka terbuka pada kulit, atau penderita penyakit mental berat.</p>
+            </details>
+            <details class="group bg-white p-6 rounded-lg shadow-md border-l-4 border-gold cursor-pointer">
+                <summary class="font-bold text-maroon flex justify-between items-center list-none">
+                    Apa yang harus dihindari setelah terapi?
+                    <span class="group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
+                </summary>
+                <p class="mt-4 leading-relaxed">Disarankan tidak mandi atau terpapar AC/udara dingin selama minimal 4 jam setelah terapi agar pori-pori yang terbuka tidak dimasuki angin kembali.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Kontak & Lokasi -->
+    <section id="contact" class="bg-dark-maroon text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-serif font-bold mb-6 text-gold">Mulai Perjalanan Kesembuhan Anda</h2>
+                    <p class="mb-8 font-medium">Kunjungi kami atau jadwalkan reservasi untuk memastikan ketersediaan tempat.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-location-dot text-gold text-xl"></i>
+                            <span class="text-white">Jl. Tradisi No. 123, Kebayoran Baru, Jakarta Selatan</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone text-gold text-xl"></i>
+                            <span class="text-white">+62 812 3456 7890</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-clock text-gold text-xl"></i>
+                            <span class="text-white">Setiap Hari: 09.00 - 20.00 WIB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white p-8 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-maroon">Formulir Reservasi</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-1 text-black">Nama Lengkap</label>
+                            <input type="text" placeholder="Contoh: Budi Santoso" class="w-full border-gray-300 border p-2 rounded focus:outline-maroon text-black">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold mb-1 text-black">WhatsApp</label>
+                                <input type="tel" placeholder="08..." class="w-full border-gray-300 border p-2 rounded focus:outline-maroon text-black">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-1 text-black">Tanggal</label>
+                                <input type="date" class="w-full border-gray-300 border p-2 rounded focus:outline-maroon text-black">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-1 text-black">Keluhan Utama</label>
+                            <textarea placeholder="Sebutkan nyeri yang Anda rasakan..." class="w-full border-gray-300 border p-2 rounded focus:outline-maroon h-24 text-black"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gold text-maroon font-bold py-3 rounded hover:bg-white hover:text-maroon border-2 border-gold transition">Kirim Permintaan Reservasi</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8 text-center border-t border-maroon">
+        <p class="text-sm">© 2026 Ho Jiu Centre. Semua Hak Dilindungi.</p>
+        <div class="mt-4 space-x-6">
+            <i class="fa-brands fa-instagram text-xl cursor-pointer hover:text-gold transition"></i>
+            <i class="fa-brands fa-facebook text-xl cursor-pointer hover:text-gold transition"></i>
+            <i class="fa-brands fa-whatsapp text-xl cursor-pointer hover:text-gold transition"></i>
+        </div>
+    </footer>
+
+</body>
+</html>
